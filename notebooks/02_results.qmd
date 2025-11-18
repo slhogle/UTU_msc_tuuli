@@ -1,0 +1,28 @@
+---
+title: "2. Costs of streptomycin resistance in key species"
+author: "Shane Hogle"
+---
+
+Note: the R code necessary to reproduce this analysis is in the directory `R/strain_growthcurves`
+
+# Introduction
+
+To better understand how evolution of Streptomycin resistance affects the growth of individual bacteria species in monoculture, Milla collected growth curves of both Streptomycin sensitive and resistant forms of all species. Experiments were conducted in 5% KB medium at 25°C and growth measurements were collected every 10 minutes with orbital shaking on a Bioscreen plate reader. Each strain was grown without antibiotic and 5, 50 or 5000 ug/ml streptomycin.
+
+## Background on the data analysis
+
+Here we use the package [`growthrates`](https://cran.r-project.org/web/packages/growthrates/index.html) to estimate the maximum specific growth rate `mu_max` using a nonparametric spline based approach. Nonparametric estimate is very fast because it doesn not require fitting a mathematical model with an explicit form.
+
+Smoothing splines are a quick method to estimate maximum growth. The method is called nonparametric, because the growth rate is directly estimated from the smoothed data without being restricted to a specific model formula.
+
+From [growthrates documentation:](https://cran.r-project.org/web/packages/growthrates/growthrates.pdf)
+
+> The method was inspired by an algorithm of [Kahm et al. (2010)](https://www.jstatsoft.org/article/view/v033i07), with different settings and assumptions. In the moment, spline fitting is always done with log-transformed data, assuming exponential growth at the time point of the maximum of the first derivative of the spline fit. All the hard work is done by function smooth.spline from package stats, that is highly user configurable. Normally, smoothness is automatically determined via cross-validation. This works well in many cases, whereas manual adjustment is required otherwise, e.g. by setting spar to a fixed value \[0, 1\] that also disables cross-validation.
+
+# Results
+
+::: {#fig-01}
+![](/figs/strain_growthcurves/growth_curves.svg)
+
+See if you can make your own figure or customize this one to look better!
+:::

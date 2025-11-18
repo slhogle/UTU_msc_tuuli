@@ -1,0 +1,34 @@
+---
+title: "Tuuli Korpinen MSc thesis"
+subtitle: "Data analysis for Tuuli's masters thesis at UTU. Fall 2025" 
+date: today
+author:
+  - name: Shane L Hogle
+    orcid: 0000-0003-2595-3863
+    affiliation:
+      - name: University of Turku
+        city: Turku
+        state: Finland
+        url: https://www.utu.fi/en
+keywords:
+  - Microbiology
+  - Ecology
+  - Evolution
+  - Antimicrobial resistance (AMR)
+license: "CC BY"
+copyright:
+  holder: Shane L Hogle
+  year: 2025
+funding: "The author received no specific funding for this work."
+#bibliography: references.bib
+---
+
+# Motivation
+
+Since the discovery of the first antibiotics nearly a century ago, humans have used these molecules to control microbial communities and treat disease. However, the widespread use of antibiotics has led to the selection for antimicrobial-resistant (AMR) bacteria, now creating one of medicine's most pressing challenges. Many forms of drug resistance impart a significant fitness cost, suggesting that when the antibiotic is removed, resistance should disappear. However, this idea is at odds with field and epidemiological studies showing the long-term persistence of AMR bacteria in the environment. Compensatory evolution is one mechanism that accounts for this apparent discrepancy, but little is understood about how ecological mechanisms (e.g., trophic and competitive interactions) influence AMR persistence in the environment. 
+
+# Background
+
+Results presented in this thesis are derived from the efforts of two PhD students (Iiina Hepolehto and Milla Simila) and one Masters student (Tuuli Korpinen). There are three experiments that are relevant to the thesis: a "community assembly experiment," strain fitness experiments, and a nematode gut colonization experiment. 
+
+Click the tabs in the menu above to learn more...

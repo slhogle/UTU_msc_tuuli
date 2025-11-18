@@ -89,7 +89,7 @@ cfus_worm_estimates <- left_join(
     CFU_worm_stderr = CFU_ml_stderr / mean_worm_count
   )
 
-# determine the ratios .This throws an error because data for some pairs do not
+# determine the ratios. This throws an error because data for some pairs do not
 # exist due to plating the wrong dilutions
 cfus_estimates_ratio <- cfus_ml_estimates %>%
   mutate(y = errors::set_errors(CFU_ml, CFU_ml_stderr)) %>%

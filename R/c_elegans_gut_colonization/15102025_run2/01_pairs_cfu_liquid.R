@@ -14,6 +14,7 @@ data_raw <- here::here(
   "c_elegans_gut_colonization",
   "15102025_run2"
 )
+
 data <- here::here(
   "data",
   "c_elegans_gut_colonization",

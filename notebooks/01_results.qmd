@@ -1,0 +1,22 @@
+---
+title: "1. Community disassembly experiment"
+author: "Shane Hogle"
+---
+
+Note: the R code necessary to reproduce this analysis is in the directory `R/community_assembly_invitro`
+
+# Introduction
+
+To understand the dynamics of AMR in complex ecological contexts, Iina conducted a community assembly experiment where a synthetic bacterial community consisting of either Streptomycin sensitive or experimentally evolved Streptomycin-resistant forms of each species were combined and allowed to interact in the presence of different streptomycin concentrations and the presence of a nematode consumer and host. 
+
+The synthetic communities are derived from an equal abundance mixture of 23 clonal bacterial species (Hogle et al. 2024). Briefly, clonal ancestor species were revived from -80°C storage, grown overnight (100% PPY medium, 30°C, shaking), then normalized to a common optical density (600 nm) for all species and mixed in equal volumes. Commmunities consisting of evoloved streptomycin-resistant species were derived from experimentally evolved populations of each species as described before (Cairns et al., 2025). Briefly, each species were passaged in liquid PPY (96 hours growth per growth cycle, 30°C) through stepwise increasing streptomycin concentrations up to an antibiotic concentration where growth stopped. Clones of each species from the prior growth cycle were isolated on PPY agar + streptomycin and archived at -80°C storage. When discussing the "evolved community" or "resistant community" we are referring to experiments started fom an equal abundnant mixture of the streptomycin resistant species.
+
+The assembly experiment was conducted by inoculating sensitive or resistant bacterial communities (10-fold dilution) into 5 mL of 5% KB in S medium in a full-factorial experiment design with 0, 5, 50, 500, or 5000 ug/ml Streptomycin and in the presence (started at 10 worms/ml) or absence of nematodes. Treatments were incubated at 25°C with gentle shaking (30 rpm) for a growth cycle of 96 hours after which cultures were diluted 10-fold into fresh 5% KB in S medium to initiate a new growth cycle. Cultures were monitored every four days to measure worm density (direct counts via microscopy) and bacterial density (absorbance at 600 nm). Cultures were destructively harvested after 4 growth cycles (16 days) to collect bacterial community DNA. Experimental samples were allowed to rest on ice for 5 minutes allowing adult animals to settle after which an aliquot of liquid was collected from the surface. Afterwards, the liquid was checked by microscopy to ensure the absence of animals then frozen at -20C for later community DNA extraction using Qiagen DNEasy kit. The community DNA was used as a template for 16S rRNA amplicon sequencing (Illumina MiSeq, v3 300 paired end reads, Illumina tru-seq sample indexing), using the conserved 16S rRNA gene as a taxonomic marker to determine the composition of the bacterial community. After sequencing, reads were mapped to the bacterial species with the highest scoring alignment.
+
+# Results
+
+::: {#fig-01}
+![](/figs/community_assembly_invitro/community_barplots.svg)
+
+Bacterial community composition under the experimental treatment levels from community dissassembly experiment. Left) Composition of the starting streptomycin sesitive (top row) and streptomycin-resistant (bottom row) species mixtures used to inoculate the main experiment. Sequencing was performed on samples taken immediately after species/strains were combined into the inoculum. Right) Composition of the bacterial communities from the main experiment. Each bar is denoted by experimental replicate (A-F) and experimental replicates are structured in a 5 column by 2 row grid based on the streptomycin concentration applied (0, 5, 50, 500, and 5000 µg/ml) in columns, and the evolutionary history of the community in rows (BacSensitive = streptomycin sensistive, ancestral species; BacResistant = streptomycin resistant, experimentally evolved species). Samples are further grouped on the x-axis based on whether the *C. elegans* nematode predator was present (CeNo/CeYes).
+:::

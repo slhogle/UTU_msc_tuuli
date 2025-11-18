@@ -84,3 +84,5 @@ rsconnect/
 
 # Python
 .venv/
+
+**/*.quarto_ipynb

@@ -1,0 +1,35 @@
+project:
+  type: website
+  resources:
+    - "css/"
+    - "js/"
+    - "*.html"
+  output-dir: docs
+
+website:
+  title: "Home"
+  navbar:
+    background: primary
+    search: true
+    left:
+      - text: "1. Community disassembly experiment"
+        href: notebooks/01_results.qmd
+      - text: "2. Costs of streptomycin resistance in key species"
+        href: notebooks/02_results.qmd
+      - text: "3. Competitive colonization of the *C. elegans* gut"
+        href: notebooks/03_results.qmd
+
+format:
+  html:
+    theme:
+     - cosmo
+    # include table of contents
+    toc: true
+    # when printing dataframes use rmarkdown::paged_table())
+    df-print: paged
+
+# auto: re-render only when source changes
+execute:
+  freeze: false
+
+editor: source

@@ -1,0 +1,31 @@
+---
+title: "3. Competitive colonization of the *C. elegans* gut"
+author: "Shane Hogle"
+---
+
+Note: the R code necessary to reproduce this analysis is in the directory `R/c_elegans_gut_colonization/15102025_run2`
+
+# Introduction
+
+Results from the community disassembly experiment revealed how key bacterial species from the synthetic community were strongly influenced by the presence of *C. elegans* predator and their evolution of streptomycin resistance. In particular, bacteria suffering a strong growth penalty from streptomycin resistance evoltuion were found in much higher abundance in the presence of the nematode compared to without. Assuming that the abundace of each species in the community reflects its competitive ability, this suggests that "something" about the nematode modifies competitive ecological dynamics to better allow poorly competitive streptomycin resistant strains to persist in the presence of superior streptomycin sensitive strains.
+
+One way that *C. elegans* has been shown to influence bacterial communities is by providing bacterial habitat inside its gut. *C. elegans* both consumes bacteria and is a host to bacteria both on its exeterior and in its gut. During feeding *C. elegans* breaks down bacteria in its pharyngeal grinder and assimilates nutrients from bacterial debris in the intestince. However, some bacteria survive this process and colonize the nematode intestine where they provide nutrients and metabolites to the worm via their metabolism. Conditions inside the worm gut can be drastically different from the surrounding medium, which can alter competive outcomes by selecting for bacterial species better adapted to the gut microenvironment. 
+
+We hypothesized that competitively inferior bacteria could persist in the presence of the worm predator because the worm gut provides a microenvironment more favorable to them than their competitors. Bacteria that colonize the worm quickly adapt to host-associated life, but they are also continually shed from the host via defecation and host lysis and death. Thus the nematode host may serve as a spatial refuge for competitively inferior streptomycin-resistant bacteria.
+
+To test this idea we used pairwise co-culture experiments between three bacteria species (competing sensitive with sensitive and resistant with resistant forms) showing the largest enrichment/depletion in response to *C. elegans* in the community experiment and high fitness differences between the streptomycin sensitive and resistant forms. In these experiments the ancestral (streptomycin sensitive) and evolved (streptomycin resistant) forms of HAMBI_0403, HAMBI_1287, and HAMBI_1977 were combined in an approximate 1:1 ratio in wells on a 96 deep-well plate at concentrations of streptomycin of 0 and 500 ug/ml. There were no cross sensitive versus resistant competition trials. Approximately, 200 germ-free adult C. elegans individuals were added to each well of the plate. After 120 hours of growth, liquid samples (no worms) were collected to determine bacterial density *in vitro*. At the same time, the worms in each well were harvested, their exteriors sterilized to remove attached bacteria, then homogenized. The homogenate was then plated to count the *in vivo* density of each bacterial species in the gut. We used the Colony Forming Unit estimators provided in [the paper:](https://doi.org/10.1128/spectrum.03946-23)
+
+> Martini KM, Boddu SS, Nemenman I, Vega NM. 2024. Maximum likelihood estimators for colony-forming units. Microbiol Spectr 12:e03946-23.
+https://doi.org/10.1128/spectrum.03946-23
+
+# Results
+
+*Note: These are results from the second run of the experiment where we were able to obtain better results -specifically some measurements of bacterial densities from the worm intestine*
+
+*Note: Sens or Res 1287 is never measured via counter selection in practice because we could not determine an antibiotic to which it was uniquely resistant and the other strains sensitive. Therefore, 1287 is never a "focal" strain in the plots below.*
+
+::: {#fig-01}
+![](/figs/c_elegans_gut_colonization/15102025_run2/cfu_counts.svg)
+
+Results of *C. elegans* competitive gut colonization experiments for three different species: 0403 = *Comamonas testeronii* 0403, 1287 = *Citrobacter koseri* 1287, and 1977 = *Pseudomonas chlororaphis* 1977. "A" = *ancestral, streptomycin sensitive form, "E" = *evolved,* streptomycin resistant form. The vertical axis depicts the percentage of the counter-selected strain (listed below the panel title) of the total CFU density. In vitro results (growth in liquid culture external to the worm) are colored red. In vivo results (growth inside C elegans gut) from the final experiemt day are shown in blue. Shape depicts the experimental replicate. Error bars are standard errors of the mean from the ML estimator and standard propagation of error.
+:::
